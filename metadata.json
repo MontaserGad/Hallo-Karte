@@ -1,0 +1,6 @@
+{
+  "name": "Hallo Karte",
+  "description": "اتعلم الألماني بطريقة ممتعة! منصة ذكية لتحويل ملفات PDF إلى بطاقات تعليمية واختبارات تفاعلية باللغة الألمانية والعربية. Deutsch lernen macht Spaß!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

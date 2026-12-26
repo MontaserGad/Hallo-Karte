@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FFF9F0;
+  --color-cream-soft: #FFFDF8;
+  --color-cream-warm: #F7EFE2;
+  --color-sky-brand: #38BDF8;
+  --color-sky-deep: #0284C7;
+  --color-teal-brand: #14B8A6;
+  --color-teal-deep: #0F766E;
+  --color-sun: #FACC15;
+  --color-sun-deep: #CA8A04;
+  --color-coral: #FB7185;
+  --color-coral-deep: #E11D48;
+  --color-navy: #0F172A;
+  --color-navy-soft: #1E293B;
+  --color-correct: #10B981;
+  --color-correct-soft: #ECFDF5;
+  --color-wrong: #EF4444;
+  --color-wrong-soft: #FEF2F2;
+
+  --font-arabic: "Cairo", system-ui, -apple-system, sans-serif;
+  --font-latin: "Nunito", "Cairo", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-arabic);
+    background-color: var(--color-cream);
+    color: var(--color-navy);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  /* Ensure German text always flows cleanly in LTR with Nunito */
+  [lang="de"],
+  .font-de {
+    font-family: var(--font-latin);
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+}
+
+.shadow-soft {
+  box-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.08), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+}
+
+.shadow-soft-lg {
+  box-shadow: 0 20px 45px -16px rgba(15, 23, 42, 0.12), 0 4px 12px -2px rgba(15, 23, 42, 0.05);
+}
+
+.shadow-card-hover {
+  box-shadow: 0 16px 36px -14px rgba(15, 23, 42, 0.14), 0 4px 10px -2px rgba(15, 23, 42, 0.05);
+}
+
+/* 3D Flashcard perspective helpers */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Gentle subtle dot background texture for hero feel */
+.bg-cream-dots {
+  background-color: #FFF9F0;
+  background-image: radial-gradient(rgba(15, 23, 42, 0.055) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

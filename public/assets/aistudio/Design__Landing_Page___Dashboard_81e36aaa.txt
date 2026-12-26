@@ -1,0 +1,14 @@
+Build a modern, playful, yet professional SaaS web application called "Hallo Karte" (Deutsch lernen macht Spaß! / اتعلم الألماني بطريقة ممتعة!).
+
+DESIGN & BRANDING:
+- Default language: Arabic (RTL layout for the whole app), while ALL German words/sentences must ALWAYS display in LTR (dir="ltr").
+- Visual identity: Friendly educational UI inspired by a cute owl mascot wearing glasses and a graduation cap.
+- Color Palette: Cream background (#FFF9F0), Sky blue (#38BDF8), Turquoise (#14B8A6), Sunny yellow (#FACC15), Coral orange (#FB7185), Navy blue accents (#0F172A), Soft green for correct, Soft red for wrong.
+- Style: Rounded cards, soft shadows, smooth animations (Framer Motion), modern Arabic & Latin typography (Cairo + Nunito), fully responsive for mobile and desktop.
+
+BUILD THESE 3 SECTIONS NOW:
+1. Landing Page: Hero section with "Hallo Karte" branding, slogan, cute owl mascot illustration/icon, "How it works" 3-step visual flow (Upload PDF -> AI Generates Cards -> Learn & Quiz), and Call-to-Action buttons to enter the Dashboard.
+2. Mock Authentication (Ready for Supabase): Clean Sign up / Login modal and User Profile dropdown.
+3. Dashboard: Welcome message, Total Score badge, Daily Goal progress bar, Learned Words count, "Word of the Day" card with German pronunciation button, and 3 quick action cards (Upload PDF, My Collections, Start Quiz).
+
+Keep the code clean and modular using React/Next.js, Tailwind CSS, and Lucide Icons. Use clean navigation between Landing Page, Dashboard, Flashcards, Quiz, and Collections.

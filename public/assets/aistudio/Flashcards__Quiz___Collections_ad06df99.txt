@@ -1,0 +1,18 @@
+Now let's build the core interactive learning experience for "Hallo Karte" using the same RTL layout, colors, and clean modular architecture:
+
+1. Interactive Flashcards Mode:
+   - Smooth 3D tap-to-flip card animation.
+   - Front side: Large German word (strictly LTR), difficulty badge (A1-C2), Favorite heart toggle, and a Pronunciation button using Web Speech API (German `de-DE`).
+   - Back side: Arabic translation, short grammar explanation note, German example sentence (LTR) + Arabic translation.
+   - Action buttons below the card: "تم الحفظ!" (Mark as Learned), "تحتاج مراجعة" (Needs Review).
+   - Add next/previous navigation and a progress indicator.
+
+2. Interactive Multiple-Choice Quiz:
+   - Display a German word (LTR) + pronunciation button and 4 Arabic options.
+   - Scoring rules: Correct = +50 points (green animation + exact message "أحسنت! إجابة صحيحة يا بطل! 🎉"), Wrong = -10 points (red animation + exact message "حاول من جديد يا بطل 💪", score must NEVER go below 0).
+   - End summary screen: Final score, accuracy %, correct/wrong count, and a replay button.
+
+3. My Collections Page:
+   - View saved collections in a clean grid.
+   - Search bar to filter German/Arabic words, plus a toggle to filter "Favorites only".
+   - Ability to edit or delete individual cards or entire collections.
